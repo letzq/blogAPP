@@ -1,5 +1,10 @@
 import { defineStore } from 'pinia'
-import { getCurrentUserInfo, logout as logoutRequest } from '@/api/auth.js'
+import {
+	getCurrentUserInfo,
+	loginByEmail as loginByEmailRequest,
+	loginByPassword as loginByPasswordRequest,
+	logout as logoutRequest
+} from '@/api/auth.js'
 import {
 	AUTH_STORAGE_KEY,
 	clearPersistedAuth,
@@ -62,10 +67,24 @@ export const useAuthStore = defineStore('auth', {
 				console.warn('init auth failed', error)
 			}
 		},
+		async loginByPasswordAction(payload) {
+			const loginData = await loginByPasswordRequest(payload)
+			this.setAuthToken(loginData)
+			await this.fetchCurrentUser()
+			return loginData
+		},
+		async loginByEmailAction(payload) {
+			const loginData = await loginByEmailRequest(payload)
+			this.setAuthToken(loginData)
+			await this.fetchCurrentUser()
+			return loginData
+		},
 		requireLogin(options = {}) {
 			if (this.isLoggedIn && this.token) {
 				return true
 			}
+
+			const redirect = options.redirect || '/pages/mine/index'
 
 			uni.showToast({
 				title: options.message || 'Please login',
@@ -73,7 +92,7 @@ export const useAuthStore = defineStore('auth', {
 			})
 
 			uni.navigateTo({
-				url: '/pages/auth/login'
+				url: `/pages/auth/login?redirect=${encodeURIComponent(redirect)}`
 			})
 
 			return false

@@ -27,6 +27,8 @@ const iconMap = {
 	auto_awesome: '/static/icons/auto-awesome.svg',
 	notifications: '/static/icons/notifications.svg',
 	person: '/static/icons/person.svg',
+	mail: '/static/icons/mail.svg',
+	lock_reset: '/static/icons/lock-reset.svg',
 	calendar_month: '/static/icons/calendar-month.svg',
 	schedule: '/static/icons/schedule.svg',
 	palette: '/static/icons/palette.svg',
