@@ -1,0 +1,126 @@
+/**
+ * Global design tokens for the blog app.
+ * Keep shared fonts, colors, spacing, and icon font setup here.
+ */
+
+@font-face {
+	font-family: "Lexend";
+	src: url("/static/fonts/lexend-400.ttf") format("truetype");
+	font-weight: 400;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Lexend";
+	src: url("/static/fonts/lexend-600.ttf") format("truetype");
+	font-weight: 600;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Lexend";
+	src: url("/static/fonts/lexend-700.ttf") format("truetype");
+	font-weight: 700;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: "Material Symbols Outlined";
+	src: url("/static/fonts/material-symbols-outlined.ttf") format("truetype");
+	font-weight: normal;
+	font-style: normal;
+}
+
+$uni-color-primary: #63d7a8;
+$uni-color-success: #4cd964;
+$uni-color-warning: #f0ad4e;
+$uni-color-error: #dd524d;
+
+$uni-text-color: #203330;
+$uni-text-color-inverse: #ffffff;
+$uni-text-color-grey: #7f9a92;
+$uni-text-color-placeholder: #8ba39c;
+$uni-text-color-disable: #c0c0c0;
+
+$uni-bg-color: #fbfdf8;
+$uni-bg-color-grey: #f4fbf7;
+$uni-bg-color-hover: #eef8f3;
+$uni-bg-color-mask: rgba(20, 40, 35, 0.28);
+
+$uni-border-color: rgba(190, 224, 212, 0.9);
+
+$uni-font-size-sm: 12px;
+$uni-font-size-base: 14px;
+$uni-font-size-lg: 16px;
+
+$uni-img-size-sm: 20px;
+$uni-img-size-base: 26px;
+$uni-img-size-lg: 40px;
+
+$uni-border-radius-sm: 8px;
+$uni-border-radius-base: 14px;
+$uni-border-radius-lg: 24px;
+$uni-border-radius-circle: 50%;
+
+$uni-spacing-row-sm: 8px;
+$uni-spacing-row-base: 12px;
+$uni-spacing-row-lg: 18px;
+
+$uni-spacing-col-sm: 8px;
+$uni-spacing-col-base: 12px;
+$uni-spacing-col-lg: 20px;
+
+$uni-opacity-disabled: 0.3;
+
+$uni-color-title: #203330;
+$uni-font-size-title: 20px;
+$uni-color-subtitle: #55716a;
+$uni-font-size-subtitle: 18px;
+$uni-color-paragraph: #4f6b64;
+$uni-font-size-paragraph: 15px;
+
+$blog-bg: #fbfdf8;
+$blog-bg-soft: #f4fbf7;
+$blog-bg-warm: #f8f5ee;
+$blog-text-main: #203330;
+$blog-text-sub: #55716a;
+$blog-text-soft: #7f9a92;
+$blog-accent: #63d7a8;
+$blog-accent-strong: #54ae8c;
+$blog-mint: #ddf7ef;
+$blog-sky: #e8f0ff;
+$blog-apricot: #fff0d9;
+$blog-pink: #fce8ef;
+$blog-card-border: rgba(219, 241, 232, 0.96);
+$blog-font-cn: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+$blog-font-serif: "Times New Roman", Georgia, serif;
+$blog-font-ui: "Lexend", "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+
+page {
+	min-height: 100%;
+	background:
+		radial-gradient(circle at top right, rgba(122, 228, 190, 0.24), transparent 30%),
+		radial-gradient(circle at top left, rgba(255, 204, 160, 0.2), transparent 24%),
+		linear-gradient(180deg, $blog-bg 0%, $blog-bg-soft 56%, $blog-bg-warm 100%);
+	color: $blog-text-main;
+	font-family: $blog-font-cn;
+}
+
+.material-symbols {
+	font-family: "Material Symbols Outlined";
+	font-weight: normal;
+	font-style: normal;
+	font-size: 24px;
+	line-height: 1;
+	letter-spacing: normal;
+	text-transform: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	white-space: nowrap;
+	word-wrap: normal;
+	direction: ltr;
+	-webkit-font-feature-settings: "liga";
+	font-feature-settings: "liga";
+	-webkit-font-smoothing: antialiased;
+}

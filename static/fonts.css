@@ -1,0 +1,28 @@
+/*
+ * Google font entry.
+ * Mini Program uses uni.loadFontFace in App.vue.
+ * Keep only shared class definitions here.
+ */
+
+.font-google-ui {
+	font-family: 'Lexend', 'Avenir Next', 'Helvetica Neue', Arial, sans-serif;
+}
+
+.material-symbols,
+.material-symbols-outlined {
+	font-family: 'Material Symbols Outlined';
+	font-weight: normal;
+	font-style: normal;
+	font-size: 24px;
+	line-height: 1;
+	letter-spacing: normal;
+	text-transform: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	white-space: nowrap;
+	word-wrap: normal;
+	direction: ltr;
+	-webkit-font-smoothing: antialiased;
+	font-feature-settings: 'liga';
+}
