@@ -3,7 +3,7 @@
 		{
 			"path": "pages/index/index",
 			"style": {
-				"navigationBarTitleText": "Mist And Code"
+				"navigationBarTitleText": "Anmin DevNotes"
 			}
 		},
 		{
@@ -47,11 +47,47 @@
 			"style": {
 				"navigationBarTitleText": "忘记密码"
 			}
+		},
+		{
+			"path": "pages/article/list",
+			"style": {
+				"navigationBarTitleText": "文章列表"
+			}
+		},
+		{
+			"path": "pages/article/detail",
+			"style": {
+				"navigationBarTitleText": "文章详情"
+			}
+		},
+		{
+			"path": "pages/category/index",
+			"style": {
+				"navigationBarTitleText": "分类"
+			}
+		},
+		{
+			"path": "pages/tag/index",
+			"style": {
+				"navigationBarTitleText": "标签"
+			}
+		},
+		{
+			"path": "pages/creator/index",
+			"style": {
+				"navigationBarTitleText": "我的创作"
+			}
+		},
+		{
+			"path": "pages/creator/editor",
+			"style": {
+				"navigationBarTitleText": "文章编辑"
+			}
 		}
 	],
 	"globalStyle": {
 		"navigationBarTextStyle": "black",
-		"navigationBarTitleText": "Mist And Code",
+		"navigationBarTitleText": "Anmin DevNotes",
 		"navigationBarBackgroundColor": "#F6F4EE",
 		"backgroundColor": "#F6F4EE"
 	},

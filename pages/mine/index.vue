@@ -28,8 +28,11 @@
 
 		<view class="frost-group">
 			<view class="section-head frost-head">
-				<AppIcon name="auto_stories" size="28rpx" />
-				<text class="section-title-cn">我的创作</text>
+				<view class="frost-head-main">
+					<AppIcon name="auto_stories" size="28rpx" />
+					<text class="section-title-cn">我的创作</text>
+				</view>
+				<text class="frost-link" @click="goCreator">进入</text>
 			</view>
 			<view class="frost-grid">
 				<view class="frost-card" @click="handleComingSoon('收藏')">
@@ -556,6 +559,12 @@ function handleComingSoon(label) {
 	})
 }
 
+function goCreator() {
+	uni.navigateTo({
+		url: '/pages/creator/index'
+	})
+}
+
 onShow(async () => {
 	const allowed = authStore.requireLogin({
 		redirect: '/pages/mine/index'
@@ -714,7 +723,23 @@ onShow(async () => {
 	}
 
 	.frost-head {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
 		margin-bottom: 16rpx;
+	}
+
+	.frost-head-main {
+		display: flex;
+		align-items: center;
+		gap: 10rpx;
+	}
+
+	.frost-link {
+		font-size: 22rpx;
+		color: #7fa194;
+		font-family: "Lexend", "PingFang SC", sans-serif;
+		font-weight: 600;
 	}
 
 	.frost-grid {

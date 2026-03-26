@@ -42,7 +42,9 @@ const iconMap = {
 	summarize: '/static/icons/summarize.svg',
 	lightbulb: '/static/icons/lightbulb.svg',
 	bookmark: '/static/icons/bookmark.svg',
-	settings: '/static/icons/settings.svg'
+	settings: '/static/icons/settings.svg',
+	visibility: '/static/icons/visibility.svg',
+	favorite: '/static/icons/favorite.svg'
 }
 
 const iconSrc = computed(() => iconMap[props.name] || iconMap.home)
